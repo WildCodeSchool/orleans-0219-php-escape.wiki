@@ -1,1 +1,1 @@
-## Votre équipe de développement dévouée : Shirley, Vanina, Giscard et Pierre
+### Votre équipe de développement dévouée : Shirley, Vanina, Giscard et Pierre
